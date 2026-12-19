@@ -1,0 +1,5 @@
+"scenario","clamped","now","future","change"
+"RCP45",FALSE,151.4,10.9,-92.8
+"RCP45",TRUE,151.4,10.9,-92.8
+"RCP85",FALSE,151.4,1.2,-99.2
+"RCP85",TRUE,151.4,1.6,-98.9
